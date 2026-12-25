@@ -1,0 +1,30 @@
+"VertexlitGeneric"
+{
+	"$basetexture"			"viper/MW/attachments/grip/angledgrip04_camo_d"
+	"$bumpmap"				"viper/MW/attachments/grip/angledgrip04_camo_n" 
+	"$phongexponenttexture"	"viper/MW/attachments/grip/angledgrip04_camo_s"
+	
+	$phong	"1"
+	$phongboost	"2.5"
+	$phongfresnelranges	"[.78 .9 1]"
+
+	$envmap	"env_cubemap"
+	$envmaptint	"[.25 .25 .25]"
+	$normalmapalphaenvmapmask	"1"
+	$envmapfresnel	"1"
+
+	$rimlight	"0"
+	$rimmask	"1"
+	$rimlightboost	"1"
+	$rimlightexponent	"2"
+	
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.5"
+		}
+		MwCamo {}
+	}
+}

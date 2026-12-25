@@ -1,0 +1,25 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/anovember94/textures/weapon_vm_ar_anovember94_xmag_c"
+	$bumpmap	"viper/mw/weapons/anovember94/textures/weapon_vm_ar_anovember94_xmag_n"
+	$phongexponenttexture	"viper/mw/weapons/anovember94/textures/weapon_vm_ar_anovember94_xmag_m"
+	$blendtintbybasealpha	"1"
+
+	$phong	"1"
+	$phongboost	"1.35"
+	"$PhongFresnelRanges"	    "[ 2 4 30 ]"
+
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask	"1"
+	$envmapfresnel	"0"	$envmaptint	"[ .035 .035 .035 ]"
+
+	Proxies
+	{
+		MwEnvMapTint
+		{
+			min	"0"
+			max	"0.5"
+		}
+		MwCamo {}
+	}
+}

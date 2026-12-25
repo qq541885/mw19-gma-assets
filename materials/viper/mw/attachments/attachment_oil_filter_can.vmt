@@ -1,0 +1,24 @@
+"VertexLitGeneric"
+{
+	$basetexture "viper/MW/attachments/silencer/attachment_oil_filter_can_c"
+	$bumpmap "viper/MW/attachments/silencer/attachment_oil_filter_can_n"
+	$phongexponenttexture "viper/MW/attachments/silencer/attachment_oil_filter_can_m"
+	$color2	"[ .3 .3 .3 ]"
+	$blendtintbybasealpha "1"
+	$phong "1"
+	$phongboost "1"
+	$phongalbedotint "1"
+	"$PhongFresnelRanges" "[ 2 4 6 ]"
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask "1"
+	$envmapfresnel "0.3"
+	$envmaptint "[ .035 .035 .035 ]"
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.1"
+		}
+	}
+}

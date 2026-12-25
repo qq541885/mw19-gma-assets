@@ -1,0 +1,26 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/aalpha12/textures/weapon_vm_sh_aalpha12_barlong_c"
+	$bumpmap	"viper/mw/weapons/aalpha12/textures/weapon_vm_sh_aalpha12_barlong_n"
+	$phongexponenttexture	"viper/mw/weapons/aalpha12/textures/weapon_vm_sh_aalpha12_barlong_m"
+	$color2	"[ .7 .7 .7 ]" //this controls the colors of the metallic part
+	$blendtintbybasealpha	"0" //this allows us to control the metallic parts
+
+	$phong	"1"
+	$phongboost	"3"
+	$phongalbedotint	"1"
+	"$PhongFresnelRanges"	    "[ 2 4 30 ]" //x = front facing, y = in between, z = parallel facing
+
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask	"1"
+	$envmapfresnel	"0.3"
+	$envmaptint	"[ .035 .035 .035 ]"
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.015"
+		}
+	}
+}

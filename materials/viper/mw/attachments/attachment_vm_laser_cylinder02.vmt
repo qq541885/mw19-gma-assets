@@ -1,0 +1,29 @@
+"VertexlitGeneric"
+{
+	"$basetexture"			"viper/MW/attachments/laser/laser_cylinder02_d"
+	"$bumpmap"				"viper/MW/attachments/laser/laser_cylinder02_n" 
+	"$phongexponenttexture"	"viper/MW/attachments/laser/laser_cylinder02_s"
+	
+	$phong	"1"
+	$phongboost	"5"
+	$phongfresnelranges	"[.78 .9 1]"
+
+	$envmap	"env_cubemap"
+	$envmaptint	"[.25 .25 .25]"
+	$normalmapalphaenvmapmask	"1"
+	$envmapfresnel	"1"
+
+	$rimlight	"0"
+	$rimmask	"1"
+	$rimlightboost	"1"
+	$rimlightexponent	"2"
+	
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.5"
+		}
+	}
+}

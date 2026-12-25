@@ -1,0 +1,38 @@
+"VertexLitGeneric"
+{
+	$basetexture			"viper/mw/weapons/mcharlie/barrel/attachment_vm_muzzledefault01_mcharlie_v17_c"
+	$bumpmap				"viper/mw/weapons/mcharlie/barrel/attachment_vm_muzzledefault01_mcharlie_v17_n"
+	$phongexponenttexture	"viper/mw/weapons/mcharlie/barrel/attachment_vm_muzzledefault01_mcharlie_v17_m"
+
+	"$color2"	"[.9 .9 .9 ]"
+	"$blendtintbybasealpha" "1"
+	"$phongexponent"		"45"
+
+	"$bumpmapalphaphongmask" 1
+
+	"$phong" "1"
+	"$phongboost"	"20"
+
+	"$phongalbedotint"	"1"
+
+	"$phongfresnelranges"	"[2 4 6]"
+
+	$envmap	"env_cubemap"
+	"$envmaptint"	"[ .05 .05 .05 ]"
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.25"
+		}
+		"MwCamo" {}
+	}
+	"$basemapalphaenvmapmask" 1
+	$envmapfresnel	"1"
+
+	"$halflambert" "1"
+	"$ambientocclusion" "1"
+	"$nocull" "0"
+
+}

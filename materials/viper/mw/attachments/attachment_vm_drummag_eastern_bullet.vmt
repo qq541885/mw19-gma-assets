@@ -1,0 +1,32 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/attachments/attachment_vm_drummag_eastern_d"
+	$bumpmap	"viper/mw/attachments/attachment_vm_drummag_eastern_n"
+	$phongexponenttexture	"viper/mw/attachments/attachment_vm_drummag_eastern_s"
+	$color2	"[ .3 .3 .3 ]"
+	$blendtintbybasealpha	"1"
+
+	$phong	"1"
+	$phongboost	"2"
+	"$PhongFresnelRanges"	    "[ 1 4 6 ]"
+
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask	"1"
+	$envmapfresnel	".3"
+
+	$rimlight	"0"
+	$rimmask	"1"
+	$rimlightboost	"1"
+	$rimlightexponent	"2"
+	$envmaptint	"[ .035 .035 .035 ]"
+
+	Proxies
+	{
+		MwEnvMapTint
+		{
+			min	"0"
+			max	"0.005"
+		}
+		MwCamo {}
+	}
+}

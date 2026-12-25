@@ -1,0 +1,19 @@
+"VertexLitGeneric"
+{
+	$basetexture			"viper/mw/weapons/galima/barrel/weapon_vm_ar_galima_railcovers_c"
+	$bumpmap				"viper/mw/weapons/galima/barrel/weapon_vm_ar_galima_railcovers_n"
+	$phongexponenttexture	"viper/mw/weapons/galima/barrel/weapon_vm_ar_galima_railcovers_m"
+
+	//"$color2"	"[.2 .2 .2]"
+	//"$blendtintbybasealpha" "1"
+
+	"$bumpmapalphaphongmask" 1
+
+	"$phong" "1"
+	"$phongboost"	"7"
+
+	"$phongalbedotint"	"1"
+
+	"$phongfresnelranges"	"[1.2 3 7]"
+
+}

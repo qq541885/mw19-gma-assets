@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/mike26/textures/weapon_vm_sh_mike26_shells_c"
+	$bumpmap	"viper/mw/weapons/mike26/textures/weapon_vm_sh_mike26_shells_n"
+	$phongexponenttexture	"viper/mw/weapons/mike26/textures/weapon_vm_sh_mike26_shells_m"
+
+	$phong	"1"
+	$phongboost	"1"
+	$phongexponent	"24"
+	$phongalbedotint	"0"
+	"$PhongFresnelRanges"	    "[ 2 4 30 ]" //x = front facing, y = in between, z = parallel facing
+}

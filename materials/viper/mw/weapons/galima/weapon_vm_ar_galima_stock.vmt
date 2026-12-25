@@ -1,0 +1,34 @@
+"VertexLitGeneric"
+{
+	$basetexture			"viper/mw/weapons/galima/stock/weapon_vm_ar_galima_stock_c"
+	$bumpmap				"viper/mw/weapons/galima/stock/weapon_vm_ar_galima_stock_n"
+	$phongexponenttexture	"viper/mw/weapons/galima/stock/weapon_vm_ar_galima_stock_m"
+
+	"$bumpmapalphaphongmask" 1
+
+	"$phong" "1"
+	"$phongboost"	"5"
+
+	"$phongalbedotint"	"1"
+
+	"$phongfresnelranges"	"[1.2 3 7]"
+
+	$envmap	"env_cubemap"
+	"$envmaptint"	"[ .05 .05 .05 ]"
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.01"
+		}
+		"MwCamo" {}
+	}
+	"$basemapalphaenvmapmask" 1
+	$envmapfresnel	"1"
+
+	"$halflambert" "1"
+	"$ambientocclusion" "1"
+	"$nocull" "0"
+
+}

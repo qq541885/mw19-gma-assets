@@ -1,0 +1,26 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/valpha/textures/weapon_vm_ar_valpha_stock_c"
+	$bumpmap	"viper/mw/weapons/valpha/textures/weapon_vm_ar_valpha_stock_n"
+	$phongexponenttexture	"viper/mw/weapons/valpha/textures/weapon_vm_ar_valpha_stock_m"
+	$color2	"[ .3 .3 .3 ]"
+	$blendtintbybasealpha	"1"
+
+	$phong	"1"
+	$phongboost	"1"
+	"$PhongFresnelRanges"	    "[ 2 4 30 ]"
+
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask	"1"
+	$envmaptint	"[ .035 .035 .035 ]"
+
+	Proxies
+	{
+		MwEnvMapTint
+		{
+			min	"0"
+			max	"0.5"
+		}
+		MwCamo {}
+	}
+}

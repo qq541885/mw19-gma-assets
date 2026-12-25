@@ -1,0 +1,27 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/oscar12/textures/weapon_vm_sh_oscar12_barrellong_c"
+	$bumpmap	"viper/mw/weapons/oscar12/textures/weapon_vm_sh_oscar12_barrellong_n"
+	$phongexponenttexture	"viper/mw/weapons/oscar12/textures/weapon_vm_sh_oscar12_barrellong_m"
+	$color2	"[ .3 .3 .3 ]"
+	$blendtintbybasealpha	"1"
+
+	$phong	"1"
+	$phongboost	"1.3"
+	"$PhongFresnelRanges"	    "[ 2 4 30 ]"
+
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask	"1"
+	$envmapfresnel	"0.3"
+	$envmaptint	"[ .035 .035 .035 ]"
+
+	Proxies
+	{
+		MwEnvMapTint
+		{
+			min	"0"
+			max	"0.05"
+		}
+		MwCamo {}
+	}
+}

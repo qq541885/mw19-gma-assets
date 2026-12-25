@@ -1,0 +1,27 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/charlie725/textures/weapon_vm_sh_charlie725_body_c"
+	$bumpmap	"viper/mw/weapons/charlie725/textures/weapon_vm_sh_charlie725_body_n"
+	$phongexponenttexture	"viper/mw/weapons/charlie725/textures/weapon_vm_sh_charlie725_body_m"
+	$color2	"[ .3 .3 .3 ]"
+	$blendtintbybasealpha	"1"
+
+	$phong	"1"
+	$phongboost	"0.55"
+	"$PhongFresnelRanges"	    "[ 2 4 30 ]"
+
+	$envmap	"env_cubemap"
+	$basemapalphaenvmapmask	"1"
+	$envmapfresnel	"0.3"
+	$envmaptint	"[ .035 .035 .035 ]"
+
+	Proxies
+	{
+		MwEnvMapTint
+		{
+			min	"0"
+			max	"0.5"
+		}
+		MwCamo {}
+	}
+}

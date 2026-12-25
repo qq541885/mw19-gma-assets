@@ -1,0 +1,27 @@
+VertexLitGeneric
+{
+	"$basetexture"			 	"viper/shared/optics/kobra_lense"
+	"$bumpmap" 				"viper/shared/optics/kobra_lense_nm"
+	"$translucent"				"1"
+	"$additive"				"1"
+
+	"$phong"					"1"
+	"$phongfresnelranges"			 "[0.76 0.921 1.25]"
+	"$phongboost"				"25"
+	"$phongexponent"				"5"
+
+	"$envmap" 				"env_cubemap"
+	"$basemapalphaenvmapmask"		"1"
+	"$envmapfresnel"				"-1"
+
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" ".25"
+		}
+		"MwSight" {}
+	}
+}
+

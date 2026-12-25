@@ -1,0 +1,28 @@
+"VertexlitGeneric"
+{
+	"$basetexture"			"viper/MW/attachments/silencer/silencerpstl02_d"
+	"$bumpmap"				"viper/MW/attachments/silencer/silencerpstl02_n" 
+	"$phongexponenttexture"	"viper/MW/attachments/silencer/silencerpstl02_s"
+	
+	$phong	"1"
+	$phongboost	"2"
+	$phongexponent	"48"
+	$phongfresnelranges	"[2 4 6]"
+
+	$envmap	"env_cubemap"
+	Proxies
+	{
+		MwEnvMapTint
+		{
+			min	"0"
+			max	"0.1"
+		}
+	}
+	$normalmapalphaenvmapmask	"1"
+	$envmapfresnel	"1"
+
+	$rimlight	"0"
+	$rimmask	"1"
+	$rimlightboost	"1"
+	$rimlightexponent	"2"
+}

@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	$basetexture	"viper/mw/weapons/sierra552/stock/weapon_vm_ar_sierra552_stock_c"
+	$bumpmap	"viper/mw/weapons/sierra552/stock/weapon_vm_ar_sierra552_stock_n"
+	$phongexponenttexture	"viper/mw/weapons/sierra552/stock/weapon_vm_ar_sierra552_stock_m"
+	$color2	"[ .85 .85 .85 ]"
+
+	$phong	"1"
+	$phongboost	"0.75"
+	"$PhongFresnelRanges"	    "[ 2 4 6 ]"
+}

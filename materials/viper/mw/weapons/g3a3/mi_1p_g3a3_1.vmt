@@ -1,0 +1,26 @@
+//Arachnit's super duper cool MLG vmt config, donut steal plz. :(
+
+"VertexLitGeneric"
+{
+//Basic
+	"$BaseTexture" 			    "viper/mw/weapons/g3a3/body/T_1P_G3A3_SC"
+	"$BumpMap" 				    "viper/mw/weapons/g3a3/body/T_1P_G3A3_N"
+	"$PhongExponentTexture"     "viper/mw/weapons/g3a3/body/T_1P_G3A3_M"
+
+//Phong
+	"$Phong"				    "1"
+	"$PhongBoost"               "5" 	//< Change as needed
+	"$PhongFresnelRanges"	    "[0.3 1 4]"
+	"$PhongAlbedoTint"          "1"
+	"$NoCull"		"1"
+
+//Rimlight
+	"$Rimlight" 			    "0"
+
+//Transparency
+	"$additive"    	 			"1"
+
+//Other
+	"$Color2"					"{ 32 32 32 }"	//< RGB colors // 64 64 64 / 92 92 92
+
+}

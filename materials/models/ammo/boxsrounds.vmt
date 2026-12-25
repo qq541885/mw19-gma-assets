@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "Models/Items/BoxSRounds"
+	$selfillum 1
+	$selfillummask "models/ammo/boxsrounds_selfillum"
+	
+	"Proxies"
+	{
+		"GmodCoopAmmoTint"
+		{
+			"red" "1"
+			"green" "1"
+			"blue" "1"
+		}
+	}
+}

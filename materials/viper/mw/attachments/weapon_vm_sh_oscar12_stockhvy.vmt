@@ -1,0 +1,34 @@
+"VertexlitGeneric"
+{
+	"$basetexture"			"viper/MW/attachments/stock/weapon_vm_sh_oscar12_stockhvy_c"
+	"$bumpmap"				"viper/MW/attachments/stock/weapon_vm_sh_oscar12_stockhvy_n" 
+	"$phongexponenttexture"	"viper/MW/attachments/stock/weapon_vm_sh_oscar12_stockhvy_m"
+	
+	"$bumpmapalphaphongmask" 1
+
+	"$phong" "1"
+	"$phongboost"	"5"
+
+	"$phongalbedotint"	"1"
+
+	"$phongfresnelranges"	"[2 4 6]"
+
+	$envmap	"env_cubemap"
+	"$envmaptint"	"[ .05 .05 .05 ]"
+	"Proxies"
+	{
+		"MwEnvMapTint"
+		{
+			"min" "0"
+			"max" "0.01"
+		}
+		"MwCamo" {}
+	}
+	"$basemapalphaenvmapmask" 1
+	$envmapfresnel	"1"
+
+	"$halflambert" "1"
+	"$ambientocclusion" "1"
+	"$nocull" "0"
+
+}
